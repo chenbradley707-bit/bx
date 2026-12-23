@@ -1,8 +1,0 @@
-📌使用说明：这个文件放你自己收藏的直播频道（TXT格式）。
-📌每行一个频道，格式是： 频道名,播放地址
-📌例如： CCTV1,https://示例.com/cctv1.m3u8 （把下面三行的 # 删掉就生效）
-📌改完记得重新上传到 GitHub，并更新 config.json 里"我的收藏直播"的链接。
-
-#CCTV1,http://example.com/cctv1.m3u8
-#CCTV5,http://example.com/cctv5.m3u8
-#浙江卫视,http://example.com/zjws.m3u8
