@@ -1,0 +1,370 @@
+{
+  "spider": "",
+  "wallpaper": "https://api.btstu.cn/sjbz/api.php?format=images",
+  "warningText": "自建源 v6：官采24站 + 9个VIP解析器 + 虎牙/斗鱼/B站直播爬虫 + 全网搜片 + 豆瓣推荐/榜单双站。配置与爬虫均托管在 GitHub(main)，走 jsdelivr CDN 加速；Gitee 仅作备用。",
+
+  "ads": [
+    "mozh_.*.com",
+    "wan.*/media/chinese/dsp"
+  ],
+  "ijk": [
+    ["group", "软解"],
+    ["decode", "decoder=#"],
+    ["packetbuffer", "4m"]
+  ],
+
+  "flags": [
+    "qq", "腾讯", "qie", "爱奇艺", "奇艺", "youku", "优酷", "sohu", "搜狐", "letv", "乐视",
+    "imgo", "cntv", "cctv", "pptv", "mgtv", "bilibili", "renrenmi", "1905", "xigua",
+    "CL4K", "ltnb", "rx", "xfyun", "wuduzy", "xmm", "QD4K", "DUZICLOUD",
+    "MAOTAI", "sgg", "douban", "nuuspc", "azi", "duanju", "tvqq"
+  ],
+
+  "parses": [
+    { "name": "🌙夜幕", "type": 0, "url": "https://www.yemu.xyz/?url=" },
+    { "name": "🐟咸鱼", "type": 0, "url": "https://jx.xyflv.cc/?url=" },
+    { "name": "💎789", "type": 0, "url": "https://m.789bh.com/?url=" },
+    { "name": "🍚8090", "type": 0, "url": "https://www.8090g.cn/?url=" },
+    { "name": "🎯xmflv", "type": 0, "url": "https://jx.xmflv.com/?url=" },
+    { "name": "💕爱豆", "type": 0, "url": "https://jx.aidouer.net/?url=" },
+    { "name": "🧊冰豆", "type": 0, "url": "https://bd.jx.cn/?url=" },
+    { "name": "🌸七七", "type": 0, "url": "https://jx.77flv.cc/?url=" },
+    { "name": "⛅腾云", "type": 0, "url": "https://api.tyun77.cn/api.php/provide/parseDicturl?url=" }
+  ],
+
+  "lives": [
+    {
+      "name": "📺电视直播 IPv4",
+      "type": 0,
+      "url": "https://www.thcy8.cn/tvbox/xyvip0zb",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "📺电视直播 IPv6",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "⭐我的收藏直播",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/live.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    }
+  ],
+
+  "sites": [
+    {
+      "key": "豆瓣",
+      "name": "🔥豆瓣｜推荐首页",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/drpy2.min.js",
+      "ext": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/drpy_douban.js",
+      "searchable": 0,
+      "changeable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "虎牙直播",
+      "name": "🐯虎牙｜网络直播(爬虫)",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/drpy2.min.js",
+      "ext": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/huya_live.js",
+      "searchable": 1,
+      "quickSearch": 0
+    },
+    {
+      "key": "斗鱼直播",
+      "name": "🐟斗鱼｜网络直播(爬虫)",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/drpy2.min.js",
+      "ext": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/douyu_live.js",
+      "searchable": 1,
+      "quickSearch": 0
+    },
+    {
+      "key": "哔哩直播",
+      "name": "📺哔哩｜网络直播(爬虫)",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/drpy2.min.js",
+      "ext": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/bili_live.js",
+      "searchable": 1,
+      "quickSearch": 0
+    },
+
+    {
+      "key": "全网搜片",
+      "name": "🔎全能｜全网搜片(爬虫)",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/drpy2.min.js",
+      "ext": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/drpy_search.js",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "豆瓣榜单",
+      "name": "⭐豆瓣｜评分榜单(爬虫)",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/drpy2.min.js",
+      "ext": "https://cdn.jsdelivr.net/gh/chenbradley707-bit/bx@main/lib/drpy_douban.js?mode=top",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+
+    {
+      "key": "niuniu",
+      "name": "🎬电影｜牛牛官采①",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8",
+      "searchable": 0,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "juliang",
+      "name": "🎬电影｜巨量官采②(36万+)",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "daliang",
+      "name": "🎬电影｜最大官采③",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "fengkuang",
+      "name": "🎬电影｜暴风官采④",
+      "type": 1,
+      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "kuaiche",
+      "name": "🎬电影｜尤酷官采⑤",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "feifan",
+      "name": "🎬电影｜非凡官采⑥",
+      "type": 1,
+      "api": "https://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xingguang",
+      "name": "🎬电影｜星光4K官采⑦",
+      "type": 1,
+      "api": "https://xkykmovie.com/api/maccms",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+
+    {
+      "key": "sdzy",
+      "name": "📺剧集｜闪电官采⑧",
+      "type": 1,
+      "api": "https://sdzyapi.com/api.php/provide/vod/",
+      "searchable": 0,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jjzy",
+      "name": "📺剧集｜吉吉官采⑨",
+      "type": 1,
+      "api": "https://caiji.jjzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "dytt",
+      "name": "📺剧集｜电影天堂官采⑩",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "YY",
+      "name": "📺剧集｜YY官采⑪",
+      "type": 1,
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "tianya",
+      "name": "📺剧集｜天涯官采⑫",
+      "type": 1,
+      "api": "https://tyyszy.com/api.php/provide/vod/",
+      "searchable": 0,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "huyaapi",
+      "name": "📺剧集｜虎牙影视⑬",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+
+    {
+      "key": "liangzi",
+      "name": "🌸动漫｜量子官采⑭",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "wujin",
+      "name": "🌸动漫｜无尽官采⑮",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "modu",
+      "name": "🌸动漫｜魔都官采⑯",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+
+    {
+      "key": "okzyw",
+      "name": "📦综合｜OK官采⑰",
+      "type": 1,
+      "api": "https://api.okzyw.net/api.php/provide/vod/",
+      "searchable": 0,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "wsyzy",
+      "name": "📦综合｜WSY官采⑱",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod/",
+      "searchable": 0,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "360zy",
+      "name": "📦综合｜360官采⑲",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jianan",
+      "name": "📦综合｜建安官采⑳",
+      "type": 1,
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "baiduzy",
+      "name": "📦综合｜百度官采㉑",
+      "type": 1,
+      "api": "https://bdzy1.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "taopian",
+      "name": "☁️网盘｜淘片㉒",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "guangsu",
+      "name": "📦综合｜光速官采㉓",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "jinying",
+      "name": "📦综合｜金鹰官采㉔",
+      "type": 1,
+      "api": "https://jinyingzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}
