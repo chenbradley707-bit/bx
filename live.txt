@@ -1,0 +1,9 @@
+# 使用说明：这个文件放你自己收藏的直播频道（TXT 格式）。
+# 每行一个频道，格式是： 频道名,播放地址
+# 例如： CCTV1,https://example.com/cctv1.m3u8 （把下面三行的 # 删掉就生效）
+# 改完重新上传到 GitHub 的 main 分支，TVBox 里重新加载配置即可。
+# 说明行都用 # 开头，TVBox 会忽略，不会变成空频道。
+#
+#CCTV1,http://example.com/cctv1.m3u8
+#CCTV5,http://example.com/cctv5.m3u8
+#浙江卫视,http://example.com/zjws.m3u8
